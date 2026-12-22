@@ -1,0 +1,20 @@
+{
+  "name": "ovos_gui_api_client",
+  "package": "ovos-gui-api-client",
+  "version": "1.0.0",
+  "title": "مكتبة ovos_gui_api_client للغة APL",
+  "description": "مكتبة ovos_gui_api_client للغة APL. كلمات عربية للغة APL تلف حزمة ovos_gui_api_client.",
+  "entry": "ovos_gui_api_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ovos-gui-api-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ovos_gui_api_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ovos_gui_api_client"
+}
